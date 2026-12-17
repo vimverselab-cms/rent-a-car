@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#ffb000",
+    "primaryContrast": "#17130a",
+    "background": "#f4f1ea",
+    "surface": "#ffffff",
+    "surfaceAlt": "#ece7dc",
+    "text": "#121519",
+    "muted": "#59616e",
+    "border": "#dcd5c7"
+  },
+  "fonts": {
+    "heading": "'Sora', 'Trebuchet MS', 'ui-sans-serif', system-ui, sans-serif",
+    "body": "'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

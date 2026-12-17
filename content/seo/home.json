@@ -1,0 +1,135 @@
+{
+  "title": "Midnight Drive — Chauffeur-Driven Car Rental in Bangladesh",
+  "description": "Rent a car with a professional driver in Dhaka, Chattogram and across Bangladesh. Sedans, SUVs, microbuses and luxury cars. Estimate the fare, then book on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Midnight Drive — Chauffeur-Driven Car Rental in Bangladesh",
+    "description": "Sedans, SUVs, microbuses and luxury cars with police-verified drivers. Hourly in the city, full-day, or across the country.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Midnight Drive — Chauffeur-Driven Car Rental",
+    "description": "Estimate the fare, then book on WhatsApp. Cars with verified drivers across Bangladesh."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRental",
+      "name": "Midnight Drive",
+      "description": "Chauffeur-driven car rental in Bangladesh. Sedans, SUVs, microbuses, luxury cars and pickups with police-verified drivers.",
+      "url": "https://midnightdrive.com.bd/",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80&auto=format&fit=crop",
+      "telephone": "+8801817807594",
+      "email": "hello@midnightdrive.com.bd",
+      "priceRange": "৳৳",
+      "currenciesAccepted": "BDT",
+      "paymentAccepted": "Cash, bKash, Nagad, Bank transfer",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House 12, Road 7, Gulshan 1",
+        "addressLocality": "Dhaka",
+        "postalCode": "1212",
+        "addressCountry": "BD"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "07:00",
+        "closes": "01:00"
+      },
+      "areaServed": [
+        "Dhaka",
+        "Chattogram",
+        "Sylhet",
+        "Cox's Bazar",
+        "Khulna"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "1200"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is fuel included in the fare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes for hourly, full-day and outstation bookings. The rate includes fuel and the driver. Tolls, parking and extra waiting are separate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who pays for tolls, parking and the driver's night stay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tolls and parking are charged at actual cost, with receipts. Overnight outstation trips add ৳800 per driver night, shown in the estimate before you send it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I confirm a booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send the request on WhatsApp. We confirm the car, driver and final fare, usually within 15 minutes between 7am and 1am. A 20% advance holds the car; the balance is paid after the trip."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I cancel or change the trip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free cancellation up to 24 hours before pickup. Within 24 hours the advance may be adjusted against a future booking. Date, car or route changes are subject to availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the cars insured and the drivers verified?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every car carries standard passenger insurance and is serviced every 5,000 km. Drivers are police-verified with at least five years of city experience. Inside Dhaka, a replacement car arrives within four hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I drive the car myself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every Midnight Drive booking includes a professional driver; we do not offer self-drive rentals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you do airport pickups at 3 a.m.?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Airport transfers run whenever flights land. Share the flight number; the first 60 minutes after landing are free, then waiting is ৳300 per hour."
+          }
+        }
+      ]
+    }
+  ],
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#0D0F12\" id=\"theme-color\">"
+  ]
+}

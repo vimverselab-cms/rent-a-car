@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Midnight Drive">
+  <rect width="64" height="64" rx="16" fill="#FFB000"/>
+  <path d="M17 46V19l15 13 15-13v27" fill="none" stroke="#17130A" stroke-width="5.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M11 25h6M8 33h5" stroke="#17130A" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

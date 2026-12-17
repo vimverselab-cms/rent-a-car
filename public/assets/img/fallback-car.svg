@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Car photo unavailable">
+  <defs>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#171A20"/>
+      <stop offset="1" stop-color="#0D0F12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#FFB000" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFB000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#road)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <path d="M0 470h800" stroke="#262C36" stroke-width="1"/>
+  <g stroke="#3A414C" stroke-width="3" stroke-linecap="round">
+    <path d="M60 520h90M210 520h90M360 520h90M510 520h90M660 520h80"/>
+  </g>
+  <g fill="none" stroke="#FFB000" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M204 392c8-46 34-70 92-78h168c52 6 84 28 104 78"/>
+    <path d="M180 392h424c24 0 40 18 40 40v34H140v-34c0-22 16-40 40-40Z"/>
+    <path d="M286 318h84v70h-116c6-34 16-55 32-70Z"/>
+    <path d="M398 318h62c38 4 62 22 78 70H398v-70Z"/>
+    <path d="M188 438h34M578 438h34"/>
+  </g>
+  <circle cx="272" cy="474" r="34" fill="#171A20" stroke="#8A94A6" stroke-width="5"/>
+  <circle cx="544" cy="474" r="34" fill="#171A20" stroke="#8A94A6" stroke-width="5"/>
+  <text x="400" y="200" text-anchor="middle" font-family="Inter, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="#8A94A6">PHOTO UNAVAILABLE</text>
+  <text x="400" y="556" text-anchor="middle" font-family="Sora, Trebuchet MS, sans-serif" font-size="20" font-weight="600" fill="#F2F4F7">Midnight Drive fleet</text>
+</svg>

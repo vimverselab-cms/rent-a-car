@@ -1,0 +1,10 @@
+{
+  "siteName": "Midnight Drive",
+  "titleTemplate": "%s · Midnight Drive",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Midnight Drive",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

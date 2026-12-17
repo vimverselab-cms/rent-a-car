@@ -1,0 +1,440 @@
+{
+  "link1": {
+    "text": "Skip to the car details",
+    "href": "#car-detail",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Desk open now",
+  "text2": "Every day, 7:00 AM – 1:00 AM",
+  "text3": "+880 1817 807594",
+  "text4": "hello@midnightdrive.com.bd",
+  "link2": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text5": "Midnight Drive",
+  "text6": "Chauffeur service",
+  "link3": {
+    "text": "Fleet",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Trip types",
+    "href": "/#trips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Routes",
+    "href": "/#routes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Corporate",
+    "href": "/#corporate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text7": "+880 1817 807594",
+  "link8": {
+    "text": "Book a car",
+    "href": "/booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Fleet",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "Porsche Panamera",
+  "text9": "That car is not in the fleet.",
+  "text10": "The link may be old, or the car may be off the road for service. The rest of the fleet is a click away.",
+  "link11": {
+    "text": "Browse the fleet",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1400&q=80&auto=format&fit=crop",
+    "alt": "Porsche Panamera — rear three-quarter view",
+    "title": null,
+    "width": 1400,
+    "height": 875,
+    "loading": "eager"
+  },
+  "text11": "View",
+  "text12": "Luxury",
+  "text13": "With driver",
+  "text14": "ID: panamera",
+  "text15": "Porsche Panamera",
+  "text16": "5.0",
+  "text17": "39 trips this year",
+  "text18": "2020",
+  "text19": "Automatic",
+  "text20": "The car for a wedding morning, a board dinner or a client who notices details.",
+  "text21": "Fare estimator",
+  "text22": "Price this trip",
+  "text23": "Live estimate",
+  "text24": "Trip type",
+  "text25": "Route",
+  "text26": "Distance",
+  "text27": "Hours",
+  "text28": "Days",
+  "text29": "Distance used",
+  "text30": "(km, optional)",
+  "text31": "Driver nights",
+  "text32": "Pickup date",
+  "text33": "Pickup time",
+  "text34": "Return trip",
+  "text35": "1.8×",
+  "text36": "Estimated total",
+  "text37": "Advance to confirm",
+  "text38": "Tolls, parking and any extra waiting are billed at cost. The final fare is confirmed on WhatsApp.",
+  "text39": "Book this car",
+  "link12": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text40": "Rates",
+  "text41": "What each kind of trip costs",
+  "text42": "Luxury class",
+  "text43": "Trip",
+  "text44": "Included",
+  "text45": "Rate",
+  "text46": "Rates include the car, a professional driver, fuel for city trips and standard insurance. The advance is 20%; the balance is paid after the trip.",
+  "text47": "In the car",
+  "text48": "Features",
+  "text49": "House rules",
+  "text50": "Good to know",
+  "text51": "Driver's food and allowance are included; outstation night stays are ৳800 per night.",
+  "text52": "Tolls and parking are charged at actual cost, with receipts.",
+  "text53": "No smoking, no alcohol and no unlisted passengers in the car.",
+  "text54": "Free cancellation up to 24 hours before pickup.",
+  "text55": "The car is delivered with a full tank and returned the same way.",
+  "image2": {
+    "src": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=70&auto=format&fit=crop",
+    "alt": "Porsche Panamera",
+    "title": null,
+    "width": 148,
+    "height": 108,
+    "loading": "eager"
+  },
+  "text56": "Porsche Panamera",
+  "text57": "Luxury · 4 seats · with driver",
+  "text58": "Estimated total",
+  "text59": "Advance 20% to confirm",
+  "text60": "Book this car",
+  "link13": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/8801817807594",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text61": "Nothing is charged on this page. Availability and the final fare are confirmed on WhatsApp.",
+  "text62": "Not sure this is the right car?",
+  "text63": "The desk can compare this with a Fortuner, a HiAce or a 5 Series and hold the best option for your dates.",
+  "link14": {
+    "text": "Ask the desk",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20can%20you%20help%20me%20choose%20a%20car%3F",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text64": "Same class",
+  "text65": "You might also like",
+  "link15": {
+    "text": "See the whole fleet",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text66": "Recently viewed",
+  "text67": "Clear",
+  "text68": "01 · Choose",
+  "text69": "A car and a trip type",
+  "text70": "02 · Confirm",
+  "text71": "Final fare on WhatsApp",
+  "text72": "03 · Go",
+  "text73": "Driver arrives, you sit back",
+  "image3": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "Midnight Drive",
+    "title": null,
+    "width": 278,
+    "height": 52,
+    "loading": "eager"
+  },
+  "text74": "Chauffeur-driven cars for the city, the highway and the airports in between. Owned and operated in Dhaka since 2016.",
+  "text75": "Fleet",
+  "link16": {
+    "text": "Sedans",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "SUVs",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Microbuses",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Luxury cars",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Pickups",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text76": "Services",
+  "link21": {
+    "text": "In-city hourly",
+    "href": "/#trips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Full day",
+    "href": "/#trips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Outside Dhaka",
+    "href": "/#routes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Airport transfers",
+    "href": "/#trips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Wedding cars",
+    "href": "/#trips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Corporate monthly",
+    "href": "/#corporate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text77": "Help",
+  "link27": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Fuel & tolls",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Cancellation",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text78": "Contact",
+  "text79": "WhatsApp ·",
+  "text80": "+880 1817 807594",
+  "text81": "+880 1817 807594",
+  "text82": "hello@midnightdrive.com.bd",
+  "text83": "House 12, Road 7, Gulshan 1, Dhaka 1212",
+  "text84": "Every day, 7:00 AM – 1:00 AM",
+  "text85": "Weekend cars go fast.",
+  "text86": "Get the weekend list on WhatsApp — open cars, last-minute rates and airport slots, sent on Thursday afternoon.",
+  "link33": {
+    "text": "Get weekend deals",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20please%20send%20me%20the%20weekend%20car%20list",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text87": "2026",
+  "text88": "Midnight Drive",
+  "text89": ". All rights reserved. Crafted in Dhaka.",
+  "link34": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text90": "bKash",
+  "text91": "Nagad",
+  "text92": "Bank transfer",
+  "text93": "Cash",
+  "text94": "Get a fare quote",
+  "text95": "Estimated total",
+  "text96": "Book this car",
+  "text97": "Menu",
+  "link38": {
+    "text": "Fleet",
+    "href": "/#fleet",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Trip types",
+    "href": "/#trips",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "Routes",
+    "href": "/#routes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link41": {
+    "text": "Corporate",
+    "href": "/#corporate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link42": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link43": {
+    "text": "Policies",
+    "href": "/policy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Appearance",
+  "link44": {
+    "text": "Book a car",
+    "href": "/booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link45": {
+    "text": "WhatsApp the desk",
+    "href": "https://wa.me/8801817807594?text=Hi%2C%20I%20want%20to%20rent%20a%20car",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text99": "Every day, 7:00 AM – 1:00 AM"
+}
